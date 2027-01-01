@@ -1,0 +1,18 @@
+{
+  "name": "Lavender",
+  "author": "Frostpane",
+  "base": "dark",
+  "backdrop": "acrylic",
+  "radius": 12,
+  "colors": {
+    "accent": "#B79CFF",
+    "text": "#F3F1F8",
+    "muted": "#ACA5C0",
+    "background": "#130F1F",
+    "sidebar": "#15112260",
+    "panel": "#151122B0",
+    "code": "#0D0A15",
+    "widget": "#181226D8",
+    "widget2": "#221B37D8"
+  }
+}

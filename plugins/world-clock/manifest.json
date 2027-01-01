@@ -1,0 +1,11 @@
+{
+  "id": "world-clock",
+  "name": "World clock",
+  "version": "1.0.0",
+  "author": "Frostpane",
+  "description": "The time in four cities.",
+  "icon": "E774",
+  "color": "#3D7DD8",
+  "interval": 1000,
+  "permissions": []
+}

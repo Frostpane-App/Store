@@ -1,0 +1,58 @@
+{
+ "format": 1,
+ "plugins": [
+  {
+   "id": "world-clock",
+   "name": "World clock",
+   "version": "1.0.0",
+   "author": "Frostpane",
+   "description": "The time in four cities.",
+   "permissions": [],
+   "icon": "E774",
+   "color": "#3D7DD8",
+   "translations": {
+    "cs": {
+     "name": "Světové hodiny",
+     "description": "Čas ve čtyřech městech."
+    }
+   },
+   "files": [
+    {
+     "path": "lang/cs.json",
+     "size": 192,
+     "sha256": "bc15ab3b4d491ba36c3eea2cd3a692a1144e981ba4f484e5acaae10d52d80131"
+    },
+    {
+     "path": "LICENSE",
+     "size": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+     "path": "manifest.json",
+     "size": 224,
+     "sha256": "1df12cdd0662e5fc2c3620bea6d739bef071b0147ee796c7a1e59268c3e3d272"
+    },
+    {
+     "path": "README.md",
+     "size": 261,
+     "sha256": "4631c3d0f98bc9804cd21c8509bcf290a136d075100d3d9054ab8dbd0fac70eb"
+    },
+    {
+     "path": "src/main.lua",
+     "size": 842,
+     "sha256": "c79738413a04aee781eaba6ad40b385db311b1914d353ba1655d609c55e64b29"
+    }
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "id": "lavender",
+   "name": "Lavender",
+   "author": "Frostpane",
+   "path": "lavender.json",
+   "size": 360,
+   "sha256": "3321bac7ddde48c1fd6e1390751122842ae095fd4008d59e39f730d4a238c874"
+  }
+ ]
+}
